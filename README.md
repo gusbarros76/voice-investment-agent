@@ -1,10 +1,8 @@
 # Voice Investment Agent
 
 POC de agente conversacional por voz para o setor de investimentos. Demonstra o pipeline completo de áudio: captura de voz → transcrição → raciocínio com LLM → síntese de fala.
-
-Desenvolvido como portfólio técnico para posição de **IA Engineer / LLM Engineer** em empresa de investimentos com foco em Call Center conversacional.
-
-**Autor:** Gustavo Barros Messora | [github.com/gusbarros76](https://github.com/gusbarros76)
+ 
+**Autor:** Gustavo Barros Messora | IA Engineer | [github.com/gusbarros76](https://github.com/gusbarros76)
 
 ---
 
